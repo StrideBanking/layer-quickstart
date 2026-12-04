@@ -1,6 +1,6 @@
 # StrideBanking — Layer Quickstart
 
-Full-stack **One-Click Onboarding (Layer)** reference application inspired by `plaid/layer-quickstart` and powered by StrideBanking (`/v1/layer/*`).
+Full-stack **One-Click Onboarding (Layer)** reference application powered by **StrideBanking** (`/v1/layer/*`).
 
 ## Onboarding Flow
 1. **`PhoneInputStep`**: Checks Layer Passport eligibility (`POST /v1/layer/sessions/check`).
